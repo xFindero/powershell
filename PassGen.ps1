@@ -63,10 +63,7 @@
 New-RandomPassword
 
 # 20-character password
-New-RandomPassword -Length 20
+New-RandomPassword -Length 15
 
 # Only letters and numbers, include ambiguous characters
 New-RandomPassword -Length 12 -IncludeSymbols:$false -ExcludeAmbiguous:$false
-
-# Copy directly to clipboard
-#New-RandomPassword -Length 18 -CopyToClipboard
